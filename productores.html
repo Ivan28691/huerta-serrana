@@ -10,22 +10,52 @@
     <link rel="stylesheet" href="css/components.css" />
   </head>
   <body>
-    <header>
-      <nav class="menu">
-        <a href="index.html">Inicio</a>
-        <a href="catalogo.html">Catálogo</a>
-        <a href="productores.html">Productores</a>
-        <a href="contacto.html">Contacto</a>
-      </nav>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+      <div class="cabecera__interior">
+        <a class="cabecera__marca" href="index.html">Huerta Serrana</a>
+
+        <nav aria-label="Navegación principal">
+          <details class="menu-movil">
+            <summary class="menu-movil__boton">Menú</summary>
+            <ul class="menu-movil__lista">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li>
+                <a href="productores.html" aria-current="page">Productores</a>
+              </li>
+              <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+          </details>
+
+          <ul class="menu-escritorio">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li>
+              <a href="productores.html" aria-current="page">Productores</a>
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
+    <main id="contenido">
       <h1>Productores</h1>
+      <p>
+        Cuatro proyectos familiares de la Sierra Norte de Madrid unidos desde
+        2018 para vender sin intermediarios.
+      </p>
+
       <div class="rejilla">
         <article class="tarjeta">
           <h2>Huerto Los Álamos</h2>
-          <p>Buitrago del Lozoya · Desde 2009.</p>
-          <p>Especialidad: hortalizas, fruta y huevos.</p>
+          <div class="etiquetas">
+            <span class="etiqueta">Buitrago del Lozoya</span>
+            <span class="etiqueta etiqueta--temporada">Desde 2009</span>
+          </div>
+          <p><strong>Especialidad:</strong> hortalizas, fruta y huevos.</p>
           <p>
             Finca familiar de 6 hectáreas con riego por goteo y certificación
             ecológica en trámite.
@@ -34,8 +64,11 @@
 
         <article class="tarjeta">
           <h2>Quesería La Peña</h2>
-          <p>Lozoyuela · Desde 2014.</p>
-          <p>Especialidad: quesos y yogures.</p>
+          <div class="etiquetas">
+            <span class="etiqueta">Lozoyuela</span>
+            <span class="etiqueta etiqueta--temporada">Desde 2014</span>
+          </div>
+          <p><strong>Especialidad:</strong> quesos y yogures.</p>
           <p>
             Rebaño de 120 cabras y 80 ovejas; elaboración artesanal con leche
             del día.
@@ -44,8 +77,11 @@
 
         <article class="tarjeta">
           <h2>Apiarios del Jarama</h2>
-          <p>El Atazar · Desde 2011.</p>
-          <p>Especialidad: miel.</p>
+          <div class="etiquetas">
+            <span class="etiqueta">El Atazar</span>
+            <span class="etiqueta etiqueta--temporada">Desde 2011</span>
+          </div>
+          <p><strong>Especialidad:</strong> miel.</p>
           <p>
             Cuarenta colmenas trashumantes entre el romero de primavera y el
             brezo de verano.
@@ -54,15 +90,61 @@
 
         <article class="tarjeta">
           <h2>Horno de Piedra</h2>
-          <p>Torrelaguna · Desde 2017.</p>
-          <p>Especialidad: pan y repostería.</p>
+          <div class="etiquetas">
+            <span class="etiqueta">Torrelaguna</span>
+            <span class="etiqueta etiqueta--temporada">Desde 2017</span>
+          </div>
+          <p><strong>Especialidad:</strong> pan y repostería.</p>
           <p>Horno de leña con masa madre propia y harinas de molino local.</p>
         </article>
       </div>
+
+      <aside class="info-lateral" aria-labelledby="titulo-datos">
+        <h2 id="titulo-datos">Datos de interés</h2>
+        <ul class="info-lateral__lista">
+          <li>
+            <strong>Cooperativa:</strong> Huerta Serrana S. Coop., alianza
+            directa de productores desde 2018, sin intermediarios.
+          </li>
+          <li>
+            <strong>Días de reparto:</strong> jueves y sábados en Madrid capital
+            y municipios de la sierra (no hay envío a toda España).
+          </li>
+          <li>
+            <strong>Plazo de pedido:</strong> mínimo 48 horas de antelación.
+          </li>
+          <li>
+            <strong>Contacto:</strong>
+            <a href="mailto:pedidos@huertaserrana.example"
+              >pedidos@huertaserrana.example</a
+            >
+            · 910 000 000.
+          </li>
+        </ul>
+      </aside>
     </main>
 
-    <footer>
-      <p>Huerta Serrana S. Coop.</p>
+    <footer class="pie">
+      <div class="pie__interior">
+        <p class="pie__titulo">Huerta Serrana S. Coop.</p>
+        <p>
+          Contacto:
+          <a href="mailto:pedidos@huertaserrana.example"
+            >pedidos@huertaserrana.example</a
+          >
+          · 910 000 000 · Reparto jueves y sábados en Madrid capital y la
+          sierra.
+        </p>
+        <p>
+          <strong>Privacidad y aviso legal:</strong> Responsable: Huerta Serrana
+          S. Coop. Finalidad: atender solicitudes de pedido o información. Base
+          jurídica: consentimiento de la persona. Conservación: hasta resolver
+          la solicitud y los plazos legales. Derechos: acceso, rectificación,
+          supresión, oposición, limitación y portabilidad escribiendo a
+          pedidos@huertaserrana.example. No se ceden datos a terceros ni se usan
+          cookies.
+        </p>
+      </div>
     </footer>
   </body>
 </html>

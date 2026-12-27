@@ -1,17 +1,60 @@
-body {
-    margin: 0;
-    padding: var(--espacio-md);
-    font-family: var(--fuente-base );
-    line-height: 1.5;
-    color: var(--color-texto);
-    background-color: var(--color-fondo);
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-h1{
-    font-family: var(--fuente-titulos);
-    color: var(--color-primario);
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--fuente-base);
+  font-size: var(--texto-base);
+  line-height: 1.6;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  color: var(--color-primario);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: var(--texto-2xl);
+  margin-bottom: var(--espacio-md);
+}
+
+h2 {
+  font-size: var(--texto-xl);
+  margin-bottom: var(--espacio-md);
+}
+
+h3 {
+  font-size: var(--texto-lg);
+  margin-bottom: var(--espacio-sm);
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: var(--espacio-md);
+}
+
+p:last-child {
+  margin-bottom: 0;
 }
 
 a {
-    color: var(--color-primario);
+  color: var(--color-primario);
+  text-underline-offset: var(--espacio-xs);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: var(--espacio-xs);
 }

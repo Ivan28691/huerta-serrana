@@ -10,30 +10,94 @@
     <link rel="stylesheet" href="css/components.css" />
   </head>
   <body>
-    <header>
-      <nav class="menu">
-        <a href="index.html">Inicio</a>
-        <a href="catalogo.html">Catálogo</a>
-        <a href="productores.html">Productores</a>
-        <a href="contacto.html">Contacto</a>
-      </nav>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+      <div class="cabecera__interior">
+        <a class="cabecera__marca" href="index.html">Huerta Serrana</a>
+
+        <nav aria-label="Navegación principal">
+          <details class="menu-movil">
+            <summary class="menu-movil__boton">Menú</summary>
+            <ul class="menu-movil__lista">
+              <li><a href="index.html" aria-current="page">Inicio</a></li>
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="productores.html">Productores</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+          </details>
+
+          <ul class="menu-escritorio">
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="productores.html">Productores</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <h1>Huerta Serrana</h1>
-      <p>De la huerta a tu mesa en menos de 48 horas.</p>
+    <main id="contenido">
+      <section class="portada">
+        <h1>Huerta Serrana</h1>
+        <p class="portada__lema">
+          De la huerta a tu mesa en menos de 48 horas.
+        </p>
+        <p>
+          Desde 2018 reunimos a cuatro productores de la Sierra Norte de Madrid
+          para vender sin intermediarios. Repartimos jueves y sábados en Madrid
+          capital y municipios de la sierra.
+        </p>
+        <div class="portada__acciones">
+          <a class="boton" href="catalogo.html">Ver catálogo</a>
+          <a class="boton boton--secundario" href="contacto.html"
+            >Solicitar cesta</a
+          >
+        </div>
+      </section>
+
+      <section>
+        <h2>Cómo funciona</h2>
+        <ol class="rejilla pasos">
+          <li class="tarjeta paso">
+            <span class="paso__numero">1</span>
+            <h3>Elige tus productos o cesta</h3>
+            <p>
+              Consulta el catálogo de temporada o escoge entre las cestas
+              Pareja, Familia y Despensa.
+            </p>
+          </li>
+          <li class="tarjeta paso">
+            <span class="paso__numero">2</span>
+            <h3>Envía tu solicitud</h3>
+            <p>
+              Rellena el formulario de contacto con un mínimo de 48 horas de
+              antelación.
+            </p>
+          </li>
+          <li class="tarjeta paso">
+            <span class="paso__numero">3</span>
+            <h3>Recíbelo en casa</h3>
+            <p>
+              Repartimos los jueves y los sábados en Madrid capital y municipios
+              de la sierra.
+            </p>
+          </li>
+        </ol>
+      </section>
+
       <section>
         <h2>Nuestras cestas</h2>
         <div class="rejilla">
           <article class="tarjeta">
-            <h3>Cesta pareja</h3>
-            <p class="tarjeta__precio">38€ al mes</p>
+            <h3>Cesta Pareja</h3>
+            <p class="tarjeta__precio">38 € / mes</p>
             <p>Para 1-2 personas. Entrega semanal.</p>
             <p>Verdura y fruta de temporada, 1 pan, 1 huevos.</p>
           </article>
           <article class="tarjeta">
-            <h3>Cesta familia</h3>
-            <p class="tarjeta__precio">62€ al mes</p>
+            <h3>Cesta Familia</h3>
+            <p class="tarjeta__precio">62 € / mes</p>
             <p>Para 3-4 personas. Entrega semanal.</p>
             <p>
               Verdura y fruta de temporada, 2 panes, 1 docena de huevos, 1 queso
@@ -41,17 +105,93 @@
             </p>
           </article>
           <article class="tarjeta">
-            <h3>Cesta despensa</h3>
-            <p class="tarjeta__precio">45€ al mes</p>
+            <h3>Cesta Despensa</h3>
+            <p class="tarjeta__precio">45 € / mes</p>
             <p>Para 2-4 personas. Entrega quincenal.</p>
             <p>Miel, mermelada, queso curado, magdalenas y 1 pan.</p>
           </article>
         </div>
       </section>
+
+      <section>
+        <h2>Comparativa de cestas</h2>
+        <div class="tabla-contenedor">
+          <table class="tabla">
+            <caption class="tabla__titulo">
+              Resumen mensual de las tres cestas disponibles
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Cesta</th>
+                <th scope="col">Precio / mes</th>
+                <th scope="col">Personas</th>
+                <th scope="col">Entrega</th>
+                <th scope="col">Contenido</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Cesta Pareja</th>
+                <td>38 €</td>
+                <td>1-2</td>
+                <td>Semanal</td>
+                <td>Verdura y fruta de temporada, 1 pan, 1 huevos</td>
+              </tr>
+              <tr>
+                <th scope="row">Cesta Familia</th>
+                <td>62 €</td>
+                <td>3-4</td>
+                <td>Semanal</td>
+                <td>
+                  Verdura y fruta de temporada, 2 panes, 1 docena de huevos, 1
+                  queso o yogures
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Cesta Despensa</th>
+                <td>45 €</td>
+                <td>2-4</td>
+                <td>Quincenal</td>
+                <td>Miel, mermelada, queso curado, magdalenas y 1 pan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="aviso">
+        <h2>Aviso de temporada</h2>
+        <p>
+          Nuestros productos siguen el ritmo de la sierra: en primavera llega la
+          miel de romero; en verano, el tomate rosa, las judías verdes y la miel
+          de brezo; y en otoño, la calabaza de invierno, la manzana reineta y la
+          mermelada de higo. Quesos, yogures, pan, magdalenas y huevos están
+          disponibles todo el año.
+        </p>
+      </section>
     </main>
 
-    <footer>
-      <p>Huerta Serrana S. Coop.</p>
+    <footer class="pie">
+      <div class="pie__interior">
+        <p class="pie__titulo">Huerta Serrana S. Coop.</p>
+        <p>
+          Contacto:
+          <a href="mailto:pedidos@huertaserrana.example"
+            >pedidos@huertaserrana.example</a
+          >
+          · 910 000 000 · Reparto jueves y sábados en Madrid capital y la
+          sierra.
+        </p>
+        <p>
+          <strong>Privacidad y aviso legal:</strong> Responsable: Huerta Serrana
+          S. Coop. Finalidad: atender solicitudes de pedido o información. Base
+          jurídica: consentimiento de la persona. Conservación: hasta resolver
+          la solicitud y los plazos legales. Derechos: acceso, rectificación,
+          supresión, oposición, limitación y portabilidad escribiendo a
+          pedidos@huertaserrana.example. No se ceden datos a terceros ni se usan
+          cookies.
+        </p>
+      </div>
     </footer>
   </body>
 </html>
