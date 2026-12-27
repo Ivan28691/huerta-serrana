@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/components.css" />
+    <script src="js/contacto.js" defer></script>
   </head>
   <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -45,9 +46,18 @@
         pedidos@huertaserrana.example o llamar al 910 000 000.
       </p>
 
-      <form class="formulario">
+      <form id="formulario-contacto" class="formulario">
+        <p class="formulario__nota">
+          Los campos marcados con
+          <span class="formulario__obligatorio" aria-hidden="true">*</span> son
+          obligatorios.
+        </p>
+
         <div class="formulario__grupo">
-          <label for="nombre">Nombre</label>
+          <label for="nombre">
+            Nombre
+            <span class="formulario__obligatorio" aria-hidden="true">*</span>
+          </label>
           <input
             class="formulario__campo"
             type="text"
@@ -59,7 +69,10 @@
         </div>
 
         <div class="formulario__grupo">
-          <label for="correo">Correo electrónico</label>
+          <label for="correo">
+            Correo electrónico
+            <span class="formulario__obligatorio" aria-hidden="true">*</span>
+          </label>
           <input
             class="formulario__campo"
             type="email"
@@ -71,7 +84,10 @@
         </div>
 
         <div class="formulario__grupo">
-          <label for="telefono">Teléfono</label>
+          <label for="telefono">
+            Teléfono
+            <span class="formulario__obligatorio" aria-hidden="true">*</span>
+          </label>
           <input
             class="formulario__campo"
             type="tel"
@@ -83,7 +99,10 @@
         </div>
 
         <div class="formulario__grupo">
-          <label for="cesta">Cesta</label>
+          <label for="cesta">
+            Cesta
+            <span class="formulario__obligatorio" aria-hidden="true">*</span>
+          </label>
           <select class="formulario__campo" id="cesta" name="cesta" required>
             <option value="">Elige una cesta</option>
             <option value="pareja">Cesta Pareja (38 € / mes)</option>
@@ -93,7 +112,7 @@
         </div>
 
         <div class="formulario__grupo">
-          <label for="comentarios">Comentarios</label>
+          <label for="comentarios">Comentarios (opcional)</label>
           <textarea
             class="formulario__campo"
             id="comentarios"
@@ -107,6 +126,7 @@
           <label for="privacidad">
             Acepto que Huerta Serrana S. Coop. use mis datos para atender esta
             solicitud (no se ceden a terceros ni se usan cookies).
+            <span class="formulario__obligatorio" aria-hidden="true">*</span>
           </label>
         </div>
 
@@ -114,6 +134,35 @@
           Enviar solicitud
         </button>
       </form>
+
+      <section
+        id="resumen-envio"
+        class="confirmacion"
+        aria-live="polite"
+        hidden
+      >
+        <h2>Solicitud registrada</h2>
+        <p>
+          Hemos preparado tu solicitud con estos datos. Te responderemos con la
+          confirmación del reparto en menos de 48 horas.
+        </p>
+        <dl class="confirmacion__lista">
+          <dt>Nombre</dt>
+          <dd id="resumen-nombre"></dd>
+
+          <dt>Correo electrónico</dt>
+          <dd id="resumen-correo"></dd>
+
+          <dt>Teléfono</dt>
+          <dd id="resumen-telefono"></dd>
+
+          <dt>Cesta elegida</dt>
+          <dd id="resumen-cesta"></dd>
+
+          <dt>Comentarios</dt>
+          <dd id="resumen-comentarios"></dd>
+        </dl>
+      </section>
     </main>
 
     <footer class="pie">

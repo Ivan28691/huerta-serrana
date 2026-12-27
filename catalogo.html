@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/components.css" />
+    <script src="js/catalogo.js" defer></script>
   </head>
   <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -44,8 +45,137 @@
         de Madrid.
       </p>
 
+      <section class="filtros" aria-label="Filtros del catálogo">
+        <div class="filtros__grupo">
+          <span class="filtros__etiqueta">Categoría:</span>
+          <div
+            class="filtros__botones"
+            role="group"
+            aria-label="Filtrar por categoría"
+          >
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="categoria"
+              data-valor="todas"
+              aria-pressed="true"
+            >
+              Todas
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="categoria"
+              data-valor="verdura"
+              aria-pressed="false"
+            >
+              Verdura
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="categoria"
+              data-valor="fruta"
+              aria-pressed="false"
+            >
+              Fruta
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="categoria"
+              data-valor="lacteo"
+              aria-pressed="false"
+            >
+              Lácteo
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="categoria"
+              data-valor="despensa"
+              aria-pressed="false"
+            >
+              Despensa
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="categoria"
+              data-valor="panaderia"
+              aria-pressed="false"
+            >
+              Panadería
+            </button>
+          </div>
+        </div>
+
+        <div class="filtros__grupo">
+          <span class="filtros__etiqueta">Temporada:</span>
+          <div
+            class="filtros__botones"
+            role="group"
+            aria-label="Filtrar por temporada"
+          >
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="temporada"
+              data-valor="todas"
+              aria-pressed="true"
+            >
+              Todas
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="temporada"
+              data-valor="primavera"
+              aria-pressed="false"
+            >
+              Primavera
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="temporada"
+              data-valor="verano"
+              aria-pressed="false"
+            >
+              Verano
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="temporada"
+              data-valor="otono"
+              aria-pressed="false"
+            >
+              Otoño
+            </button>
+            <button
+              type="button"
+              class="filtro-boton"
+              data-filtro="temporada"
+              data-valor="todo"
+              aria-pressed="false"
+            >
+              Todo el año
+            </button>
+          </div>
+        </div>
+
+        <p id="contador-productos" class="filtros__contador" aria-live="polite">
+          Mostrando 12 de 12 productos
+        </p>
+      </section>
+
       <div class="rejilla">
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="verdura"
+          data-temporada="verano"
+        >
           <h2>Tomate rosa de la sierra</h2>
           <div class="etiquetas">
             <span class="etiqueta">Verdura</span>
@@ -58,7 +188,11 @@
           </p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="verdura"
+          data-temporada="otono"
+        >
           <h2>Calabaza de invierno</h2>
           <div class="etiquetas">
             <span class="etiqueta">Verdura</span>
@@ -71,7 +205,11 @@
           </p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="verdura"
+          data-temporada="verano"
+        >
           <h2>Judías verdes</h2>
           <div class="etiquetas">
             <span class="etiqueta">Verdura</span>
@@ -84,7 +222,7 @@
           </p>
         </article>
 
-        <article class="tarjeta">
+        <article class="tarjeta" data-categoria="fruta" data-temporada="otono">
           <h2>Manzana reineta</h2>
           <div class="etiquetas">
             <span class="etiqueta">Fruta</span>
@@ -97,7 +235,7 @@
           </p>
         </article>
 
-        <article class="tarjeta">
+        <article class="tarjeta" data-categoria="lacteo" data-temporada="todo">
           <h2>Queso curado de cabra</h2>
           <div class="etiquetas">
             <span class="etiqueta">Lácteo</span>
@@ -108,7 +246,7 @@
           <p class="tarjeta__alergenos"><strong>Alérgenos:</strong> leche.</p>
         </article>
 
-        <article class="tarjeta">
+        <article class="tarjeta" data-categoria="lacteo" data-temporada="todo">
           <h2>Yogur natural de oveja</h2>
           <div class="etiquetas">
             <span class="etiqueta">Lácteo</span>
@@ -119,7 +257,11 @@
           <p class="tarjeta__alergenos"><strong>Alérgenos:</strong> leche.</p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="despensa"
+          data-temporada="primavera"
+        >
           <h2>Miel de romero</h2>
           <div class="etiquetas">
             <span class="etiqueta">Despensa</span>
@@ -132,7 +274,11 @@
           </p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="despensa"
+          data-temporada="verano"
+        >
           <h2>Miel de brezo</h2>
           <div class="etiquetas">
             <span class="etiqueta">Despensa</span>
@@ -145,7 +291,11 @@
           </p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="panaderia"
+          data-temporada="todo"
+        >
           <h2>Pan de centeno de masa madre</h2>
           <div class="etiquetas">
             <span class="etiqueta">Panadería</span>
@@ -156,7 +306,11 @@
           <p class="tarjeta__alergenos"><strong>Alérgenos:</strong> gluten.</p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="panaderia"
+          data-temporada="todo"
+        >
           <h2>Magdalenas de aceite de oliva</h2>
           <div class="etiquetas">
             <span class="etiqueta">Panadería</span>
@@ -169,7 +323,11 @@
           </p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="despensa"
+          data-temporada="todo"
+        >
           <h2>Huevos camperos</h2>
           <div class="etiquetas">
             <span class="etiqueta">Despensa</span>
@@ -180,7 +338,11 @@
           <p class="tarjeta__alergenos"><strong>Alérgenos:</strong> huevo.</p>
         </article>
 
-        <article class="tarjeta">
+        <article
+          class="tarjeta"
+          data-categoria="despensa"
+          data-temporada="otono"
+        >
           <h2>Mermelada de higo</h2>
           <div class="etiquetas">
             <span class="etiqueta">Despensa</span>
@@ -193,6 +355,11 @@
           </p>
         </article>
       </div>
+
+      <p id="sin-resultados" class="aviso" hidden>
+        No hay productos disponibles para esa combinación de categoría y
+        temporada.
+      </p>
     </main>
 
     <footer class="pie">
