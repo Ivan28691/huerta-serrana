@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contacto | Huerta Serrana</title>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="productores.html">Productores</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Contacto</h1>
+      <p>
+        Reparto los jueves y sábados en Madrid capital y la sierra, con al menos
+        48 horas de antelación. También puedes escribir a
+        pedidos@huertaserrana.example o llamar al 910 000 000.
+      </p>
+
+      <form class="formulario">
+        <div class="formulario__grupo">
+          <label for="nombre">Nombre</label>
+          <input
+            class="formulario__campo"
+            type="text"
+            id="nombre"
+            name="nombre"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="formulario__grupo">
+          <label for="correo">Correo electrónico</label>
+          <input
+            class="formulario__campo"
+            type="email"
+            id="correo"
+            name="correo"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="formulario__grupo">
+          <label for="telefono">Teléfono</label>
+          <input
+            class="formulario__campo"
+            type="tel"
+            id="telefono"
+            name="telefono"
+            autocomplete="tel"
+            required
+          />
+        </div>
+
+        <div class="formulario__grupo">
+          <label for="cesta">Cesta</label>
+          <select class="formulario__campo" id="cesta" name="cesta" required>
+            <option value="">Elige una cesta</option>
+            <option value="pareja">Cesta Pareja (38 € / mes)</option>
+            <option value="familia">Cesta Familia (62 € / mes)</option>
+            <option value="despensa">Cesta Despensa (45 € / mes)</option>
+          </select>
+        </div>
+
+        <div class="formulario__grupo">
+          <label for="comentarios">Comentarios</label>
+          <textarea
+            class="formulario__campo"
+            id="comentarios"
+            name="comentarios"
+            rows="4"
+          ></textarea>
+        </div>
+
+        <div class="formulario__casilla">
+          <input
+            type="checkbox"
+            id="privacidad"
+            name="privacidad"
+            required
+          />
+          <label for="privacidad">
+            Acepto que Huerta Serrana S. Coop. use mis datos para atender esta
+            solicitud (no se ceden a terceros ni se usan cookies).
+          </label>
+        </div>
+
+        <button class="formulario__boton" type="submit">
+          Enviar solicitud
+        </button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Huerta Serrana S. Coop.</p>
+    </footer>
+  </body>
+</html>

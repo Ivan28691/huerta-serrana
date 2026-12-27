@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    padding: var(--espacio-md);
+    font-family: var(--fuente-base );
+    line-height: 1.5;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+h1{
+    font-family: var(--fuente-titulos);
+    color: var(--color-primario);
+}
+
+a {
+    color: var(--color-primario);
+}
