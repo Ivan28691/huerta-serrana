@@ -1,0 +1,33 @@
+:root {
+  /* Colores oficiales (Anexo C) */
+  --color-primario: #2f5d3a;   /* Verde sierra */
+  --color-fondo: #faf6ec;      /* Crema */
+  --color-acento: #b5532a;     /* Tierra */
+  --color-texto: #1f2a22;      /* Tinta */
+  --color-superficie: #e8e2d2; /* Arena */
+  --color-destacado: #f2b134;  /* Miel (solo decorativo o con Tinta encima) */
+  --color-apagado: #8a8f86;    /* Gris musgo (no usar en texto normal) */
+  --color-blanco: #ffffff;     /* Texto sobre Verde sierra */
+
+  /* Tipografía (fuentes del sistema, sin recursos externos) */
+  --fuente-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --fuente-titulos: Georgia, "Times New Roman", serif;
+
+  --texto-sm: 0.875rem;
+  --texto-base: 1rem;
+  --texto-lg: 1.25rem;
+  --texto-xl: 1.5rem;
+  --texto-2xl: 2rem;
+
+  /* Escala de espaciado */
+  --espacio-xs: 0.25rem;
+  --espacio-sm: 0.5rem;
+  --espacio-md: 1rem;
+  --espacio-lg: 1.5rem;
+  --espacio-xl: 2.5rem;
+
+  /* Radios y ancho máximo */
+  --radio-sm: 0.25rem;
+  --radio-md: 0.5rem;
+  --ancho-maximo: 75rem;
+}
